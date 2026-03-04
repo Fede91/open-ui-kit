@@ -1,0 +1,58 @@
+# @open/ui-kit
+
+> UI component library for OPEN/ projects. Terminal-aesthetic, dark-first, Tailwind-based.
+
+## Quick Start
+
+```bash
+npm install @open/ui-kit
+```
+
+```tsx
+import { Button, Section, ThemeProvider } from "@open/ui-kit";
+
+function App() {
+  return (
+    <ThemeProvider>
+      <Section>
+        <Button>DEPLOY</Button>
+      </Section>
+    </ThemeProvider>
+  );
+}
+```
+
+## Subpath Imports
+
+- `@open/ui-kit` — All exports
+- `@open/ui-kit/primitives` — Button, Section, Modal, Badge
+- `@open/ui-kit/landing` — Header, Hero, Footer, PricingCard, FAQ, CookieBanner
+- `@open/ui-kit/app` — Webapp components (placeholder)
+- `@open/ui-kit/themes` — ThemeProvider, darkTerminal, useTheme
+- `@open/ui-kit/tokens` — colors, typography, spacing, animations
+
+## Components
+
+### Primitives
+- **Button** — Terminal-style `[button]` with primary/secondary variants. Renders as `<a>` with `href`.
+- **Section** — Framer Motion scroll-triggered fade-in container. Max-width 800px.
+- **Modal** — Overlay modal with animated scale-in. Generic children (no markdown).
+- **Badge** — Status badge: `live` (green), `beta` (amber), `dev` (gray).
+
+### Landing
+- **Header** — Fixed header with blur-on-scroll. Props: `logo`, `nav[]`.
+- **Hero** — Full-height hero. Props: `tagline`, `title`, `description`, `actions`, `seoContext`.
+- **Footer** — Minimal footer. Props: `logo`, `copyright`, `links[]`.
+- **PricingCard** — Single pricing card. Props: `icon`, `title`, `features[]`, `price`, `action`.
+- **FAQ** — Accordion. Props: `items[]` with `question`/`answer`.
+- **CookieBanner** — Consent banner with localStorage. Props: `storageKey`, `onAccept`.
+
+## Peer Dependencies
+- react >= 18
+- react-dom >= 18
+- tailwindcss >= 3.4
+
+## Docs
+- [Components](docs/components.md)
+- [Tokens](docs/tokens.md)
+- [Themes](docs/themes.md)
